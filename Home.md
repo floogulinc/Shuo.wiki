@@ -1,1 +1,3 @@
-Welcome to the Shuo wiki!
+# Shou
+
+Welcome to the documentation. __It's currently a work in progress.__
